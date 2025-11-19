@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Facial Recognition Attendance System</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <div class="header-content">
+                <h1>👤 Attendance System</h1>
+                <p>Real-time Facial Recognition</p>
+            </div>
+            <button class="reload-btn" onclick="reloadFaces()">
+                ⟳ Reload Faces
+            </button>
+        </header>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Video Feed Section -->
+            <section class="video-section">
+                <div class="video-container">
+                    <img src="/video_feed" alt="Video Feed" class="video-stream">
+                </div>
+                <div class="video-info">
+                    <p>Real-time Detection Active</p>
+                </div>
+            </section>
+
+            <!-- Stats and Attendance -->
+            <aside class="sidebar">
+                <!-- Statistics -->
+                <div class="stats-card">
+                    <h2>Today's Statistics</h2>
+                    <div class="stats-grid">
+                        <div class="stat-item">
+                            <div class="stat-number" id="presentCount">0</div>
+                            <div class="stat-label">Present</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number" id="absentCount">0</div>
+                            <div class="stat-label">Absent</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number" id="totalCount">0</div>
+                            <div class="stat-label">Total</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Attendance List -->
+                <div class="attendance-card">
+                    <h2>Marked Attendance</h2>
+                    <div class="attendance-list" id="attendanceList">
+                        <p class="empty-state">No attendance marked yet</p>
+                    </div>
+                </div>
+            </aside>
+        </main>
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

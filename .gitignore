@@ -1,0 +1,43 @@
+# Python cache & compiled files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment folders
+venv/
+prj/
+env/
+.venv/
+ENV/
+
+# Flask instance / runtime files
+instance/
+*.db
+*.sqlite3
+
+# Environment variables
+.env
+.env.*
+
+# Logs
+*.log
+
+# Byte-compiled / temporary files
+*.tmp
+*.swp
+*.swo
+
+# macOS system files (if applicable)
+.DS_Store
+
+# VS Code settings
+.vscode/
+
+# Node modules if using frontend builds
+node_modules/
+
+# Build outputs
+/dist/
+/build/
+/coverage/
